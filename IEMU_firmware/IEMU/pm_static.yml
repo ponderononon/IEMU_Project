@@ -1,0 +1,19 @@
+imu_log:
+  address: 0x0E5000
+  size: 0x80000      # 512mb
+  region: flash_primary
+
+bootconf:
+  address: 0xffd080
+  size: 0x4
+  region: bootconf
+
+otp:
+  address: 0xffd500
+  size: 0x47c
+  region: otp
+
+sram_primary:
+  address: 0x20000000
+  size: 0x2f000
+  region: sram_primary

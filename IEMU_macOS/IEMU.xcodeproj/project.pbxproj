@@ -1,0 +1,826 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BC81F9F32F7C51C400A864DB /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = BC81F9F22F7C51C400A864DB /* GRDB */; };
+		BC81F9F92F7C525B00A864DB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC81F9F52F7C525B00A864DB /* Assets.xcassets */; };
+		BC81F9FB2F7C525B00A864DB /* IEMUApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81F9F72F7C525B00A864DB /* IEMUApp.swift */; };
+		BC81FA032F7C532400A864DB /* Navigation.md in Resources */ = {isa = PBXBuildFile; fileRef = BC81F9FD2F7C532400A864DB /* Navigation.md */; };
+		BC81FA042F7C532400A864DB /* AppTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA012F7C532400A864DB /* AppTabView.swift */; };
+		BC81FA052F7C532400A864DB /* NavigationCoordinator+Routes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81F9FF2F7C532400A864DB /* NavigationCoordinator+Routes.swift */; };
+		BC81FA062F7C532400A864DB /* NavigationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81F9FE2F7C532400A864DB /* NavigationCoordinator.swift */; };
+		BC81FA072F7C532400A864DB /* AppTabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA002F7C532400A864DB /* AppTabs.swift */; };
+		BC81FA082F7C532400A864DB /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81F9FC2F7C532400A864DB /* AppServices.swift */; };
+		BC81FA542F7C533900A864DB /* Imu_Ble_Doc.md in Resources */ = {isa = PBXBuildFile; fileRef = BC81FA092F7C533900A864DB /* Imu_Ble_Doc.md */; };
+		BC81FA552F7C533900A864DB /* ConnectionStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA102F7C533900A864DB /* ConnectionStatus.swift */; };
+		BC81FA562F7C533900A864DB /* EndianHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA0F2F7C533900A864DB /* EndianHelper.swift */; };
+		BC81FA572F7C533900A864DB /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA282F7C533900A864DB /* Session.swift */; };
+		BC81FA582F7C533900A864DB /* MahonyAHRS.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA322F7C533900A864DB /* MahonyAHRS.swift */; };
+		BC81FA592F7C533900A864DB /* ImuRecordingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA0A2F7C533900A864DB /* ImuRecordingController.swift */; };
+		BC81FA5A2F7C533900A864DB /* ParticipantSelectionCapsuleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA3E2F7C533900A864DB /* ParticipantSelectionCapsuleView.swift */; };
+		BC81FA5B2F7C533900A864DB /* ConnectionDisplayCapsule.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA3B2F7C533900A864DB /* ConnectionDisplayCapsule.swift */; };
+		BC81FA5C2F7C533900A864DB /* ImuRecording.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA2B2F7C533900A864DB /* ImuRecording.swift */; };
+		BC81FA5D2F7C533900A864DB /* ImuChartTransformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA2F2F7C533900A864DB /* ImuChartTransformer.swift */; };
+		BC81FA5E2F7C533900A864DB /* AppDatabase+Migration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA142F7C533900A864DB /* AppDatabase+Migration.swift */; };
+		BC81FA5F2F7C533900A864DB /* RecentTrialViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA422F7C533900A864DB /* RecentTrialViewModel.swift */; };
+		BC81FA602F7C533900A864DB /* ImuFrameDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA0D2F7C533900A864DB /* ImuFrameDecoder.swift */; };
+		BC81FA612F7C533900A864DB /* ImuChartsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA4C2F7C533900A864DB /* ImuChartsViewModel.swift */; };
+		BC81FA622F7C533900A864DB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA382F7C533900A864DB /* ContentView.swift */; };
+		BC81FA632F7C533900A864DB /* AppDatabase+ImuChartQueries.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA242F7C533900A864DB /* AppDatabase+ImuChartQueries.swift */; };
+		BC81FA642F7C533900A864DB /* DateFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA512F7C533900A864DB /* DateFormatter.swift */; };
+		BC81FA652F7C533900A864DB /* ExportContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA472F7C533900A864DB /* ExportContent.swift */; };
+		BC81FA662F7C533900A864DB /* AppDatabase+CRUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA182F7C533900A864DB /* AppDatabase+CRUD.swift */; };
+		BC81FA672F7C533900A864DB /* ParticipantTrialViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA3A2F7C533900A864DB /* ParticipantTrialViewModel.swift */; };
+		BC81FA682F7C533900A864DB /* CsvExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA352F7C533900A864DB /* CsvExportService.swift */; };
+		BC81FA692F7C533900A864DB /* AppDatabase+ParticipantsQueries.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA202F7C533900A864DB /* AppDatabase+ParticipantsQueries.swift */; };
+		BC81FA6A2F7C533900A864DB /* MainDataViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA442F7C533900A864DB /* MainDataViewModel.swift */; };
+		BC81FA6B2F7C533900A864DB /* Trial.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA2A2F7C533900A864DB /* Trial.swift */; };
+		BC81FA6C2F7C533900A864DB /* AppDatabase+ParticipantsWrites.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA1A2F7C533900A864DB /* AppDatabase+ParticipantsWrites.swift */; };
+		BC81FA6D2F7C533900A864DB /* AddParticipantContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA492F7C533900A864DB /* AddParticipantContent.swift */; };
+		BC81FA6E2F7C533900A864DB /* RecordButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA3D2F7C533900A864DB /* RecordButtonView.swift */; };
+		BC81FA6F2F7C533900A864DB /* AppDatabse+Configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA162F7C533900A864DB /* AppDatabse+Configuration.swift */; };
+		BC81FA702F7C533900A864DB /* ImuCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA0B2F7C533900A864DB /* ImuCoordinator.swift */; };
+		BC81FA712F7C533900A864DB /* Participant.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA272F7C533900A864DB /* Participant.swift */; };
+		BC81FA722F7C533900A864DB /* TrialDisplayCapsuleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA3F2F7C533900A864DB /* TrialDisplayCapsuleView.swift */; };
+		BC81FA732F7C533900A864DB /* ImuChartScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA4D2F7C533900A864DB /* ImuChartScreen.swift */; };
+		BC81FA742F7C533900A864DB /* AppDatabase+SessionWrites.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA1B2F7C533900A864DB /* AppDatabase+SessionWrites.swift */; };
+		BC81FA752F7C533900A864DB /* AppDatabase+ImuWrites.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA1E2F7C533900A864DB /* AppDatabase+ImuWrites.swift */; };
+		BC81FA762F7C533900A864DB /* AppDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA132F7C533900A864DB /* AppDatabase.swift */; };
+		BC81FA772F7C533900A864DB /* ImuChartPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA302F7C533900A864DB /* ImuChartPoint.swift */; };
+		BC81FA782F7C533900A864DB /* AppDatabase+Reader.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA172F7C533900A864DB /* AppDatabase+Reader.swift */; };
+		BC81FA792F7C533900A864DB /* Summarize.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA2E2F7C533900A864DB /* Summarize.swift */; };
+		BC81FA7A2F7C533900A864DB /* BleEventStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA0C2F7C533900A864DB /* BleEventStream.swift */; };
+		BC81FA7B2F7C533900A864DB /* RecentTrialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA412F7C533900A864DB /* RecentTrialView.swift */; };
+		BC81FA7C2F7C533900A864DB /* AppDatabase+TrialsQueries.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA222F7C533900A864DB /* AppDatabase+TrialsQueries.swift */; };
+		BC81FA7D2F7C533900A864DB /* MainDataContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA462F7C533900A864DB /* MainDataContent.swift */; };
+		BC81FA7E2F7C533900A864DB /* RecordingStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA3C2F7C533900A864DB /* RecordingStatusView.swift */; };
+		BC81FA7F2F7C533900A864DB /* ImuSampleRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA2C2F7C533900A864DB /* ImuSampleRow.swift */; };
+		BC81FA802F7C533900A864DB /* IMUChannelChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA4E2F7C533900A864DB /* IMUChannelChartView.swift */; };
+		BC81FA812F7C533900A864DB /* ImuExportTransformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA342F7C533900A864DB /* ImuExportTransformer.swift */; };
+		BC81FA822F7C533900A864DB /* SessionCalibration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA292F7C533900A864DB /* SessionCalibration.swift */; };
+		BC81FA832F7C533900A864DB /* AppDatabase+TrialsWrites.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA1D2F7C533900A864DB /* AppDatabase+TrialsWrites.swift */; };
+		BC81FA842F7C533900A864DB /* ImuStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA0E2F7C533900A864DB /* ImuStorage.swift */; };
+		BC81FA852F7C533900A864DB /* MainMeasurementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA392F7C533900A864DB /* MainMeasurementView.swift */; };
+		BC81FA862F7C533900A864DB /* AppDatabase+SessionCalibrationQueries.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA212F7C533900A864DB /* AppDatabase+SessionCalibrationQueries.swift */; };
+		BC81FA872F7C533900A864DB /* SummarizeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA4F2F7C533900A864DB /* SummarizeCardView.swift */; };
+		BC81FA882F7C533900A864DB /* AppDatabase+ImuQueries.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA232F7C533900A864DB /* AppDatabase+ImuQueries.swift */; };
+		BC81FA892F7C533900A864DB /* MainDataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA452F7C533900A864DB /* MainDataView.swift */; };
+		BC81FA8A2F7C533900A864DB /* AppDatabase+SessionCalibrationWrites.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC81FA1C2F7C533900A864DB /* AppDatabase+SessionCalibrationWrites.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BC81F9E32F7C519100A864DB /* IEMU.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IEMU.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC81F9F52F7C525B00A864DB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC81F9F72F7C525B00A864DB /* IEMUApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IEMUApp.swift; sourceTree = "<group>"; };
+		BC81F9FC2F7C532400A864DB /* AppServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppServices.swift; sourceTree = "<group>"; };
+		BC81F9FD2F7C532400A864DB /* Navigation.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Navigation.md; sourceTree = "<group>"; };
+		BC81F9FE2F7C532400A864DB /* NavigationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationCoordinator.swift; sourceTree = "<group>"; };
+		BC81F9FF2F7C532400A864DB /* NavigationCoordinator+Routes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NavigationCoordinator+Routes.swift"; sourceTree = "<group>"; };
+		BC81FA002F7C532400A864DB /* AppTabs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTabs.swift; sourceTree = "<group>"; };
+		BC81FA012F7C532400A864DB /* AppTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTabView.swift; sourceTree = "<group>"; };
+		BC81FA092F7C533900A864DB /* Imu_Ble_Doc.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Imu_Ble_Doc.md; sourceTree = "<group>"; };
+		BC81FA0A2F7C533900A864DB /* ImuRecordingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuRecordingController.swift; sourceTree = "<group>"; };
+		BC81FA0B2F7C533900A864DB /* ImuCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuCoordinator.swift; sourceTree = "<group>"; };
+		BC81FA0C2F7C533900A864DB /* BleEventStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleEventStream.swift; sourceTree = "<group>"; };
+		BC81FA0D2F7C533900A864DB /* ImuFrameDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuFrameDecoder.swift; sourceTree = "<group>"; };
+		BC81FA0E2F7C533900A864DB /* ImuStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuStorage.swift; sourceTree = "<group>"; };
+		BC81FA0F2F7C533900A864DB /* EndianHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndianHelper.swift; sourceTree = "<group>"; };
+		BC81FA102F7C533900A864DB /* ConnectionStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionStatus.swift; sourceTree = "<group>"; };
+		BC81FA132F7C533900A864DB /* AppDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDatabase.swift; sourceTree = "<group>"; };
+		BC81FA142F7C533900A864DB /* AppDatabase+Migration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+Migration.swift"; sourceTree = "<group>"; };
+		BC81FA162F7C533900A864DB /* AppDatabse+Configuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabse+Configuration.swift"; sourceTree = "<group>"; };
+		BC81FA172F7C533900A864DB /* AppDatabase+Reader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+Reader.swift"; sourceTree = "<group>"; };
+		BC81FA182F7C533900A864DB /* AppDatabase+CRUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+CRUD.swift"; sourceTree = "<group>"; };
+		BC81FA1A2F7C533900A864DB /* AppDatabase+ParticipantsWrites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+ParticipantsWrites.swift"; sourceTree = "<group>"; };
+		BC81FA1B2F7C533900A864DB /* AppDatabase+SessionWrites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+SessionWrites.swift"; sourceTree = "<group>"; };
+		BC81FA1C2F7C533900A864DB /* AppDatabase+SessionCalibrationWrites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+SessionCalibrationWrites.swift"; sourceTree = "<group>"; };
+		BC81FA1D2F7C533900A864DB /* AppDatabase+TrialsWrites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+TrialsWrites.swift"; sourceTree = "<group>"; };
+		BC81FA1E2F7C533900A864DB /* AppDatabase+ImuWrites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+ImuWrites.swift"; sourceTree = "<group>"; };
+		BC81FA202F7C533900A864DB /* AppDatabase+ParticipantsQueries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+ParticipantsQueries.swift"; sourceTree = "<group>"; };
+		BC81FA212F7C533900A864DB /* AppDatabase+SessionCalibrationQueries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+SessionCalibrationQueries.swift"; sourceTree = "<group>"; };
+		BC81FA222F7C533900A864DB /* AppDatabase+TrialsQueries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+TrialsQueries.swift"; sourceTree = "<group>"; };
+		BC81FA232F7C533900A864DB /* AppDatabase+ImuQueries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+ImuQueries.swift"; sourceTree = "<group>"; };
+		BC81FA242F7C533900A864DB /* AppDatabase+ImuChartQueries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDatabase+ImuChartQueries.swift"; sourceTree = "<group>"; };
+		BC81FA272F7C533900A864DB /* Participant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Participant.swift; sourceTree = "<group>"; };
+		BC81FA282F7C533900A864DB /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		BC81FA292F7C533900A864DB /* SessionCalibration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCalibration.swift; sourceTree = "<group>"; };
+		BC81FA2A2F7C533900A864DB /* Trial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trial.swift; sourceTree = "<group>"; };
+		BC81FA2B2F7C533900A864DB /* ImuRecording.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuRecording.swift; sourceTree = "<group>"; };
+		BC81FA2C2F7C533900A864DB /* ImuSampleRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuSampleRow.swift; sourceTree = "<group>"; };
+		BC81FA2E2F7C533900A864DB /* Summarize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Summarize.swift; sourceTree = "<group>"; };
+		BC81FA2F2F7C533900A864DB /* ImuChartTransformer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuChartTransformer.swift; sourceTree = "<group>"; };
+		BC81FA302F7C533900A864DB /* ImuChartPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuChartPoint.swift; sourceTree = "<group>"; };
+		BC81FA322F7C533900A864DB /* MahonyAHRS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MahonyAHRS.swift; sourceTree = "<group>"; };
+		BC81FA342F7C533900A864DB /* ImuExportTransformer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuExportTransformer.swift; sourceTree = "<group>"; };
+		BC81FA352F7C533900A864DB /* CsvExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CsvExportService.swift; sourceTree = "<group>"; };
+		BC81FA382F7C533900A864DB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BC81FA392F7C533900A864DB /* MainMeasurementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMeasurementView.swift; sourceTree = "<group>"; };
+		BC81FA3A2F7C533900A864DB /* ParticipantTrialViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticipantTrialViewModel.swift; sourceTree = "<group>"; };
+		BC81FA3B2F7C533900A864DB /* ConnectionDisplayCapsule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionDisplayCapsule.swift; sourceTree = "<group>"; };
+		BC81FA3C2F7C533900A864DB /* RecordingStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingStatusView.swift; sourceTree = "<group>"; };
+		BC81FA3D2F7C533900A864DB /* RecordButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordButtonView.swift; sourceTree = "<group>"; };
+		BC81FA3E2F7C533900A864DB /* ParticipantSelectionCapsuleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticipantSelectionCapsuleView.swift; sourceTree = "<group>"; };
+		BC81FA3F2F7C533900A864DB /* TrialDisplayCapsuleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrialDisplayCapsuleView.swift; sourceTree = "<group>"; };
+		BC81FA412F7C533900A864DB /* RecentTrialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentTrialView.swift; sourceTree = "<group>"; };
+		BC81FA422F7C533900A864DB /* RecentTrialViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentTrialViewModel.swift; sourceTree = "<group>"; };
+		BC81FA442F7C533900A864DB /* MainDataViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainDataViewModel.swift; sourceTree = "<group>"; };
+		BC81FA452F7C533900A864DB /* MainDataView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainDataView.swift; sourceTree = "<group>"; };
+		BC81FA462F7C533900A864DB /* MainDataContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainDataContent.swift; sourceTree = "<group>"; };
+		BC81FA472F7C533900A864DB /* ExportContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportContent.swift; sourceTree = "<group>"; };
+		BC81FA492F7C533900A864DB /* AddParticipantContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddParticipantContent.swift; sourceTree = "<group>"; };
+		BC81FA4C2F7C533900A864DB /* ImuChartsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuChartsViewModel.swift; sourceTree = "<group>"; };
+		BC81FA4D2F7C533900A864DB /* ImuChartScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImuChartScreen.swift; sourceTree = "<group>"; };
+		BC81FA4E2F7C533900A864DB /* IMUChannelChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMUChannelChartView.swift; sourceTree = "<group>"; };
+		BC81FA4F2F7C533900A864DB /* SummarizeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummarizeCardView.swift; sourceTree = "<group>"; };
+		BC81FA512F7C533900A864DB /* DateFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatter.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BC81F9E02F7C519100A864DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC81F9F32F7C51C400A864DB /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BC81F9DA2F7C519100A864DB = {
+			isa = PBXGroup;
+			children = (
+				BC81F9F82F7C525B00A864DB /* IEMU */,
+				BC81F9E42F7C519100A864DB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BC81F9E42F7C519100A864DB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC81F9E32F7C519100A864DB /* IEMU.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BC81F9F82F7C525B00A864DB /* IEMU */ = {
+			isa = PBXGroup;
+			children = (
+				BC81F9F72F7C525B00A864DB /* IEMUApp.swift */,
+				BC81F9FC2F7C532400A864DB /* AppServices.swift */,
+				BC81F9F52F7C525B00A864DB /* Assets.xcassets */,
+				BC81FA022F7C532400A864DB /* Navigation */,
+				BC81FA122F7C533900A864DB /* IMU_BLE_DataPipeline */,
+				BC81FA262F7C533900A864DB /* Database */,
+				BC81FA2D2F7C533900A864DB /* Models */,
+				BC81FA372F7C533900A864DB /* Services */,
+				BC81FA532F7C533900A864DB /* Views */,
+			);
+			path = IEMU;
+			sourceTree = "<group>";
+		};
+		BC81FA022F7C532400A864DB /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				BC81F9FD2F7C532400A864DB /* Navigation.md */,
+				BC81F9FE2F7C532400A864DB /* NavigationCoordinator.swift */,
+				BC81F9FF2F7C532400A864DB /* NavigationCoordinator+Routes.swift */,
+				BC81FA002F7C532400A864DB /* AppTabs.swift */,
+				BC81FA012F7C532400A864DB /* AppTabView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		BC81FA112F7C533900A864DB /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA0F2F7C533900A864DB /* EndianHelper.swift */,
+				BC81FA102F7C533900A864DB /* ConnectionStatus.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		BC81FA122F7C533900A864DB /* IMU_BLE_DataPipeline */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA092F7C533900A864DB /* Imu_Ble_Doc.md */,
+				BC81FA0A2F7C533900A864DB /* ImuRecordingController.swift */,
+				BC81FA0B2F7C533900A864DB /* ImuCoordinator.swift */,
+				BC81FA0C2F7C533900A864DB /* BleEventStream.swift */,
+				BC81FA0D2F7C533900A864DB /* ImuFrameDecoder.swift */,
+				BC81FA0E2F7C533900A864DB /* ImuStorage.swift */,
+				BC81FA112F7C533900A864DB /* Helper */,
+			);
+			path = IMU_BLE_DataPipeline;
+			sourceTree = "<group>";
+		};
+		BC81FA152F7C533900A864DB /* Migrations */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA142F7C533900A864DB /* AppDatabase+Migration.swift */,
+			);
+			path = Migrations;
+			sourceTree = "<group>";
+		};
+		BC81FA192F7C533900A864DB /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA162F7C533900A864DB /* AppDatabse+Configuration.swift */,
+				BC81FA172F7C533900A864DB /* AppDatabase+Reader.swift */,
+				BC81FA182F7C533900A864DB /* AppDatabase+CRUD.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		BC81FA1F2F7C533900A864DB /* Writes */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA1A2F7C533900A864DB /* AppDatabase+ParticipantsWrites.swift */,
+				BC81FA1B2F7C533900A864DB /* AppDatabase+SessionWrites.swift */,
+				BC81FA1C2F7C533900A864DB /* AppDatabase+SessionCalibrationWrites.swift */,
+				BC81FA1D2F7C533900A864DB /* AppDatabase+TrialsWrites.swift */,
+				BC81FA1E2F7C533900A864DB /* AppDatabase+ImuWrites.swift */,
+			);
+			path = Writes;
+			sourceTree = "<group>";
+		};
+		BC81FA252F7C533900A864DB /* Queries */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA202F7C533900A864DB /* AppDatabase+ParticipantsQueries.swift */,
+				BC81FA212F7C533900A864DB /* AppDatabase+SessionCalibrationQueries.swift */,
+				BC81FA222F7C533900A864DB /* AppDatabase+TrialsQueries.swift */,
+				BC81FA232F7C533900A864DB /* AppDatabase+ImuQueries.swift */,
+				BC81FA242F7C533900A864DB /* AppDatabase+ImuChartQueries.swift */,
+			);
+			path = Queries;
+			sourceTree = "<group>";
+		};
+		BC81FA262F7C533900A864DB /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA132F7C533900A864DB /* AppDatabase.swift */,
+				BC81FA152F7C533900A864DB /* Migrations */,
+				BC81FA192F7C533900A864DB /* Core */,
+				BC81FA1F2F7C533900A864DB /* Writes */,
+				BC81FA252F7C533900A864DB /* Queries */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		BC81FA2D2F7C533900A864DB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA272F7C533900A864DB /* Participant.swift */,
+				BC81FA282F7C533900A864DB /* Session.swift */,
+				BC81FA292F7C533900A864DB /* SessionCalibration.swift */,
+				BC81FA2A2F7C533900A864DB /* Trial.swift */,
+				BC81FA2B2F7C533900A864DB /* ImuRecording.swift */,
+				BC81FA2C2F7C533900A864DB /* ImuSampleRow.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BC81FA312F7C533900A864DB /* ImuChart */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA2E2F7C533900A864DB /* Summarize.swift */,
+				BC81FA2F2F7C533900A864DB /* ImuChartTransformer.swift */,
+				BC81FA302F7C533900A864DB /* ImuChartPoint.swift */,
+			);
+			path = ImuChart;
+			sourceTree = "<group>";
+		};
+		BC81FA332F7C533900A864DB /* SensorFusion */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA322F7C533900A864DB /* MahonyAHRS.swift */,
+			);
+			path = SensorFusion;
+			sourceTree = "<group>";
+		};
+		BC81FA362F7C533900A864DB /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA342F7C533900A864DB /* ImuExportTransformer.swift */,
+				BC81FA352F7C533900A864DB /* CsvExportService.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		BC81FA372F7C533900A864DB /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA312F7C533900A864DB /* ImuChart */,
+				BC81FA332F7C533900A864DB /* SensorFusion */,
+				BC81FA362F7C533900A864DB /* Export */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BC81FA402F7C533900A864DB /* ViewComponents */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA3B2F7C533900A864DB /* ConnectionDisplayCapsule.swift */,
+				BC81FA3C2F7C533900A864DB /* RecordingStatusView.swift */,
+				BC81FA3D2F7C533900A864DB /* RecordButtonView.swift */,
+				BC81FA3E2F7C533900A864DB /* ParticipantSelectionCapsuleView.swift */,
+				BC81FA3F2F7C533900A864DB /* TrialDisplayCapsuleView.swift */,
+			);
+			path = ViewComponents;
+			sourceTree = "<group>";
+		};
+		BC81FA432F7C533900A864DB /* Measurement */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA392F7C533900A864DB /* MainMeasurementView.swift */,
+				BC81FA3A2F7C533900A864DB /* ParticipantTrialViewModel.swift */,
+				BC81FA402F7C533900A864DB /* ViewComponents */,
+				BC81FA412F7C533900A864DB /* RecentTrialView.swift */,
+				BC81FA422F7C533900A864DB /* RecentTrialViewModel.swift */,
+			);
+			path = Measurement;
+			sourceTree = "<group>";
+		};
+		BC81FA482F7C533900A864DB /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA472F7C533900A864DB /* ExportContent.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		BC81FA4A2F7C533900A864DB /* AddParticipant */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA492F7C533900A864DB /* AddParticipantContent.swift */,
+			);
+			path = AddParticipant;
+			sourceTree = "<group>";
+		};
+		BC81FA4B2F7C533900A864DB /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA442F7C533900A864DB /* MainDataViewModel.swift */,
+				BC81FA452F7C533900A864DB /* MainDataView.swift */,
+				BC81FA462F7C533900A864DB /* MainDataContent.swift */,
+				BC81FA482F7C533900A864DB /* Export */,
+				BC81FA4A2F7C533900A864DB /* AddParticipant */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BC81FA502F7C533900A864DB /* ImuCharts */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA4C2F7C533900A864DB /* ImuChartsViewModel.swift */,
+				BC81FA4D2F7C533900A864DB /* ImuChartScreen.swift */,
+				BC81FA4E2F7C533900A864DB /* IMUChannelChartView.swift */,
+				BC81FA4F2F7C533900A864DB /* SummarizeCardView.swift */,
+			);
+			path = ImuCharts;
+			sourceTree = "<group>";
+		};
+		BC81FA522F7C533900A864DB /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA512F7C533900A864DB /* DateFormatter.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		BC81FA532F7C533900A864DB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BC81FA382F7C533900A864DB /* ContentView.swift */,
+				BC81FA432F7C533900A864DB /* Measurement */,
+				BC81FA4B2F7C533900A864DB /* Data */,
+				BC81FA502F7C533900A864DB /* ImuCharts */,
+				BC81FA522F7C533900A864DB /* Helper */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BC81F9E22F7C519100A864DB /* IEMU */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC81F9EE2F7C519200A864DB /* Build configuration list for PBXNativeTarget "IEMU" */;
+			buildPhases = (
+				BC81F9DF2F7C519100A864DB /* Sources */,
+				BC81F9E02F7C519100A864DB /* Frameworks */,
+				BC81F9E12F7C519100A864DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IEMU;
+			packageProductDependencies = (
+				BC81F9F22F7C51C400A864DB /* GRDB */,
+			);
+			productName = IEMU;
+			productReference = BC81F9E32F7C519100A864DB /* IEMU.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC81F9DB2F7C519100A864DB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					BC81F9E22F7C519100A864DB = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = BC81F9DE2F7C519100A864DB /* Build configuration list for PBXProject "IEMU" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BC81F9DA2F7C519100A864DB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BC81F9F12F7C51C400A864DB /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BC81F9E42F7C519100A864DB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BC81F9E22F7C519100A864DB /* IEMU */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BC81F9E12F7C519100A864DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC81FA032F7C532400A864DB /* Navigation.md in Resources */,
+				BC81FA542F7C533900A864DB /* Imu_Ble_Doc.md in Resources */,
+				BC81F9F92F7C525B00A864DB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC81F9DF2F7C519100A864DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC81F9FB2F7C525B00A864DB /* IEMUApp.swift in Sources */,
+				BC81FA042F7C532400A864DB /* AppTabView.swift in Sources */,
+				BC81FA052F7C532400A864DB /* NavigationCoordinator+Routes.swift in Sources */,
+				BC81FA062F7C532400A864DB /* NavigationCoordinator.swift in Sources */,
+				BC81FA072F7C532400A864DB /* AppTabs.swift in Sources */,
+				BC81FA082F7C532400A864DB /* AppServices.swift in Sources */,
+				BC81FA552F7C533900A864DB /* ConnectionStatus.swift in Sources */,
+				BC81FA562F7C533900A864DB /* EndianHelper.swift in Sources */,
+				BC81FA572F7C533900A864DB /* Session.swift in Sources */,
+				BC81FA582F7C533900A864DB /* MahonyAHRS.swift in Sources */,
+				BC81FA592F7C533900A864DB /* ImuRecordingController.swift in Sources */,
+				BC81FA5A2F7C533900A864DB /* ParticipantSelectionCapsuleView.swift in Sources */,
+				BC81FA5B2F7C533900A864DB /* ConnectionDisplayCapsule.swift in Sources */,
+				BC81FA5C2F7C533900A864DB /* ImuRecording.swift in Sources */,
+				BC81FA5D2F7C533900A864DB /* ImuChartTransformer.swift in Sources */,
+				BC81FA5E2F7C533900A864DB /* AppDatabase+Migration.swift in Sources */,
+				BC81FA5F2F7C533900A864DB /* RecentTrialViewModel.swift in Sources */,
+				BC81FA602F7C533900A864DB /* ImuFrameDecoder.swift in Sources */,
+				BC81FA612F7C533900A864DB /* ImuChartsViewModel.swift in Sources */,
+				BC81FA622F7C533900A864DB /* ContentView.swift in Sources */,
+				BC81FA632F7C533900A864DB /* AppDatabase+ImuChartQueries.swift in Sources */,
+				BC81FA642F7C533900A864DB /* DateFormatter.swift in Sources */,
+				BC81FA652F7C533900A864DB /* ExportContent.swift in Sources */,
+				BC81FA662F7C533900A864DB /* AppDatabase+CRUD.swift in Sources */,
+				BC81FA672F7C533900A864DB /* ParticipantTrialViewModel.swift in Sources */,
+				BC81FA682F7C533900A864DB /* CsvExportService.swift in Sources */,
+				BC81FA692F7C533900A864DB /* AppDatabase+ParticipantsQueries.swift in Sources */,
+				BC81FA6A2F7C533900A864DB /* MainDataViewModel.swift in Sources */,
+				BC81FA6B2F7C533900A864DB /* Trial.swift in Sources */,
+				BC81FA6C2F7C533900A864DB /* AppDatabase+ParticipantsWrites.swift in Sources */,
+				BC81FA6D2F7C533900A864DB /* AddParticipantContent.swift in Sources */,
+				BC81FA6E2F7C533900A864DB /* RecordButtonView.swift in Sources */,
+				BC81FA6F2F7C533900A864DB /* AppDatabse+Configuration.swift in Sources */,
+				BC81FA702F7C533900A864DB /* ImuCoordinator.swift in Sources */,
+				BC81FA712F7C533900A864DB /* Participant.swift in Sources */,
+				BC81FA722F7C533900A864DB /* TrialDisplayCapsuleView.swift in Sources */,
+				BC81FA732F7C533900A864DB /* ImuChartScreen.swift in Sources */,
+				BC81FA742F7C533900A864DB /* AppDatabase+SessionWrites.swift in Sources */,
+				BC81FA752F7C533900A864DB /* AppDatabase+ImuWrites.swift in Sources */,
+				BC81FA762F7C533900A864DB /* AppDatabase.swift in Sources */,
+				BC81FA772F7C533900A864DB /* ImuChartPoint.swift in Sources */,
+				BC81FA782F7C533900A864DB /* AppDatabase+Reader.swift in Sources */,
+				BC81FA792F7C533900A864DB /* Summarize.swift in Sources */,
+				BC81FA7A2F7C533900A864DB /* BleEventStream.swift in Sources */,
+				BC81FA7B2F7C533900A864DB /* RecentTrialView.swift in Sources */,
+				BC81FA7C2F7C533900A864DB /* AppDatabase+TrialsQueries.swift in Sources */,
+				BC81FA7D2F7C533900A864DB /* MainDataContent.swift in Sources */,
+				BC81FA7E2F7C533900A864DB /* RecordingStatusView.swift in Sources */,
+				BC81FA7F2F7C533900A864DB /* ImuSampleRow.swift in Sources */,
+				BC81FA802F7C533900A864DB /* IMUChannelChartView.swift in Sources */,
+				BC81FA812F7C533900A864DB /* ImuExportTransformer.swift in Sources */,
+				BC81FA822F7C533900A864DB /* SessionCalibration.swift in Sources */,
+				BC81FA832F7C533900A864DB /* AppDatabase+TrialsWrites.swift in Sources */,
+				BC81FA842F7C533900A864DB /* ImuStorage.swift in Sources */,
+				BC81FA852F7C533900A864DB /* MainMeasurementView.swift in Sources */,
+				BC81FA862F7C533900A864DB /* AppDatabase+SessionCalibrationQueries.swift in Sources */,
+				BC81FA872F7C533900A864DB /* SummarizeCardView.swift in Sources */,
+				BC81FA882F7C533900A864DB /* AppDatabase+ImuQueries.swift in Sources */,
+				BC81FA892F7C533900A864DB /* MainDataView.swift in Sources */,
+				BC81FA8A2F7C533900A864DB /* AppDatabase+SessionCalibrationWrites.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC81F9EC2F7C519200A864DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Q53GGCY8ZM;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC81F9ED2F7C519200A864DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Q53GGCY8ZM;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BC81F9EF2F7C519200A864DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q53GGCY8ZM;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "\"Allows to find Sensors\"";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bebopsport.IEMU;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		BC81F9F02F7C519200A864DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q53GGCY8ZM;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "\"Allows to find Sensors\"";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bebopsport.IEMU;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BC81F9DE2F7C519100A864DB /* Build configuration list for PBXProject "IEMU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC81F9EC2F7C519200A864DB /* Debug */,
+				BC81F9ED2F7C519200A864DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC81F9EE2F7C519200A864DB /* Build configuration list for PBXNativeTarget "IEMU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC81F9EF2F7C519200A864DB /* Debug */,
+				BC81F9F02F7C519200A864DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BC81F9F12F7C51C400A864DB /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BC81F9F22F7C51C400A864DB /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BC81F9F12F7C51C400A864DB /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BC81F9DB2F7C519100A864DB /* Project object */;
+}
